@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1795129050">
+  <File Type="VDS-TIMING-PB" Name="morse2ASCII_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="morse2ASCII_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="morse2ASCII.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="morse2ASCII_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="morse2ASCII_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="morse2ASCII_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="morse2ASCII.vds"/>
+  <File Type="REPORTS-TCL" Name="morse2ASCII_reports.tcl"/>
+  <File Type="PA-TCL" Name="morse2ASCII.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/new/5b_shift_reg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/5b_shift_reg.v"/>
+        <Attr Name="ImportTime" Val="1794536246"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/button_updated.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/button_updated.v"/>
+        <Attr Name="ImportTime" Val="1793915088"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/dFF.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v"/>
+        <Attr Name="ImportTime" Val="1793307551"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed_fsm.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v"/>
+        <Attr Name="ImportTime" Val="1793307547"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/decoder_generic.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/decoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276644"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/edge_detector.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/edge_detector.v"/>
+        <Attr Name="ImportTime" Val="1793915204"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/hex2sseg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/hex2sseg.v"/>
+        <Attr Name="ImportTime" Val="1790276638"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/morse_decoder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v"/>
+        <Attr Name="ImportTime" Val="1795065993"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/mux6b_8to1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/mux6b_8to1.v"/>
+        <Attr Name="ImportTime" Val="1791437399"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/mux8b_2to1.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/sseg_driver_m.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/sseg_driver_m.v"/>
+        <Attr Name="ImportTime" Val="1794535361"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/synch_rom.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/synch_rom.v"/>
+        <Attr Name="ImportTime" Val="1795065358"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/timer_parameter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v"/>
+        <Attr Name="ImportTime" Val="1794535267"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/udl_counter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v"/>
+        <Attr Name="ImportTime" Val="1791418146"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/morse2ASCII.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/morse2ASCII_lut.mem">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="morse2ASCII"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../lab10_Morse_Code/lab10_Morse_Code.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1794534730"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="fifo_generator_0"/>
+</GenRun>

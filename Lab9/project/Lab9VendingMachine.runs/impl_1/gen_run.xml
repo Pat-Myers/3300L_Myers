@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794517152">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="Item_FSM_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="Item_FSM_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="Item_FSM.vdi"/>
+  <File Type="BG-DRC" Name="Item_FSM.drc"/>
+  <File Type="BG-BGN" Name="Item_FSM.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="Item_FSM.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="Item_FSM.ltx"/>
+  <File Type="PL-LTX-FILE" Name="Item_FSM_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="Item_FSM_boot.ltx"/>
+  <File Type="LTX-FILE" Name="Item_FSM.ltx"/>
+  <File Type="PL-BIF-FILE" Name="Item_FSM_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="Item_FSM_boot.bif"/>
+  <File Type="BIF-FILE" Name="Item_FSM.bif"/>
+  <File Type="MMI-FILE" Name="Item_FSM.mmi"/>
+  <File Type="RBD_FILE" Name="Item_FSM.rbd"/>
+  <File Type="NPI_FILE" Name="Item_FSM.npi"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="Item_FSM_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="Item_FSM_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="Item_FSM_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="Item_FSM_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="Item_FSM_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="Item_FSM_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="Item_FSM_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="Item_FSM_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="Item_FSM_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="Item_FSM_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="Item_FSM_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="Item_FSM_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="Item_FSM_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="Item_FSM_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="Item_FSM.rcdo"/>
+  <File Type="RNPI_FILE" Name="Item_FSM.rnpi"/>
+  <File Type="CFI_FILE" Name="Item_FSM.cfi"/>
+  <File Type="RCFI_FILE" Name="Item_FSM.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="Item_FSM_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="Item_FSM_boot.pdi"/>
+  <File Type="PDI-FILE" Name="Item_FSM.pdi"/>
+  <File Type="BITSTR-MMI" Name="Item_FSM.mmi"/>
+  <File Type="BITSTR-BMM" Name="Item_FSM_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="Item_FSM.nky"/>
+  <File Type="BITSTR-RBT" Name="Item_FSM.rbt"/>
+  <File Type="BITSTR-MSK" Name="Item_FSM.msk"/>
+  <File Type="BG-BIN" Name="Item_FSM.bin"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-XML" Name="Item_FSM.xml"/>
+  <File Type="BG-BIT" Name="Item_FSM.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="Item_FSM.ncr"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="Item_FSM_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="Item_FSM_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="Item_FSM_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="Item_FSM_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="Item_FSM_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="Item_FSM_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="Item_FSM_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="Item_FSM_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="Item_FSM_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="Item_FSM_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="Item_FSM_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="Item_FSM_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="Item_FSM_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="Item_FSM_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="Item_FSM_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="Item_FSM_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="Item_FSM_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="Item_FSM_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="Item_FSM_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="Item_FSM_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="Item_FSM_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="Item_FSM_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="Item_FSM_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="Item_FSM_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="Item_FSM_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="Item_FSM_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="Item_FSM_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="Item_FSM_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="Item_FSM_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="Item_FSM_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="Item_FSM_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="Item_FSM_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="Item_FSM_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="Item_FSM_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="Item_FSM_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="Item_FSM_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="Item_FSM_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="Item_FSM_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="Item_FSM_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="Item_FSM_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="Item_FSM_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="Item_FSM_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="Item_FSM_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="Item_FSM_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="Item_FSM_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="Item_FSM_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="Item_FSM_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="Item_FSM_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="Item_FSM_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="Item_FSM_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="Item_FSM_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="Item_FSM_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="Item_FSM_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="Item_FSM.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="Item_FSM_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="Item_FSM_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="Item_FSM_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="Item_FSM_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="Item_FSM_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="Item_FSM_timing_summary_init.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="Item_FSM.nts"/>
+  <File Type="REPORTS-TCL" Name="Item_FSM_reports.tcl"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="Item_FSM_pld_unmask.rcdo"/>
+  <File Type="PA-TCL" Name="Item_FSM.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/new/DoubleDabble.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/new/DoubleDabble.v"/>
+        <Attr Name="ImportTime" Val="1789615203"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/add3.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/new/add3.v"/>
+        <Attr Name="ImportTime" Val="1789612936"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/button_updated.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/button_updated.v"/>
+        <Attr Name="ImportTime" Val="1793915088"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/Downloads/debouncer_delayed.v"/>
+        <Attr Name="ImportTime" Val="1793307551"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed_fsm.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v"/>
+        <Attr Name="ImportTime" Val="1793307547"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/decoder_generic.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/Downloads/decoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276644"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/edge_detector.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/edge_detector.v"/>
+        <Attr Name="ImportTime" Val="1793915204"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/hex2sseg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/Downloads/hex2sseg.v"/>
+        <Attr Name="ImportTime" Val="1790276638"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/mux6b_8to1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/new/mux6b_8to1.v"/>
+        <Attr Name="ImportTime" Val="1791437399"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/pwm_improved.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/pwm_improved.v"/>
+        <Attr Name="ImportTime" Val="1794516132"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/rgb_driver.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/rgb_driver.v"/>
+        <Attr Name="ImportTime" Val="1794516084"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/sseg_driver_m.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/new/sseg_driver_m.v"/>
+        <Attr Name="ImportTime" Val="1791439755"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/timer_input.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/timer_input.v"/>
+        <Attr Name="ImportTime" Val="1791418121"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/timer_parameter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/sources_1/imports/Downloads/timer_parameter.v"/>
+        <Attr Name="ImportTime" Val="1792041224"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Item_FSM.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="Item_FSM"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab8TrafficControl/Lab8TrafficControl.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1793311237"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

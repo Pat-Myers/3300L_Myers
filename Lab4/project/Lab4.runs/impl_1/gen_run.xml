@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1791401712">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="accumulator_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="accumulator_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="accumulator.vdi"/>
+  <File Type="BG-DRC" Name="accumulator.drc"/>
+  <File Type="BG-BGN" Name="accumulator.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="accumulator.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="accumulator.ltx"/>
+  <File Type="PL-LTX-FILE" Name="accumulator_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="accumulator_boot.ltx"/>
+  <File Type="LTX-FILE" Name="accumulator.ltx"/>
+  <File Type="PL-BIF-FILE" Name="accumulator_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="accumulator_boot.bif"/>
+  <File Type="BIF-FILE" Name="accumulator.bif"/>
+  <File Type="MMI-FILE" Name="accumulator.mmi"/>
+  <File Type="RBD_FILE" Name="accumulator.rbd"/>
+  <File Type="NPI_FILE" Name="accumulator.npi"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="accumulator_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="accumulator_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="accumulator_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="accumulator_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="accumulator_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="accumulator_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="accumulator_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="accumulator_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="accumulator_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="accumulator_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="accumulator_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="accumulator_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="accumulator_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="accumulator_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="accumulator.rcdo"/>
+  <File Type="RNPI_FILE" Name="accumulator.rnpi"/>
+  <File Type="CFI_FILE" Name="accumulator.cfi"/>
+  <File Type="RCFI_FILE" Name="accumulator.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="accumulator_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="accumulator_boot.pdi"/>
+  <File Type="PDI-FILE" Name="accumulator.pdi"/>
+  <File Type="BITSTR-MMI" Name="accumulator.mmi"/>
+  <File Type="BITSTR-BMM" Name="accumulator_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="accumulator.nky"/>
+  <File Type="BITSTR-RBT" Name="accumulator.rbt"/>
+  <File Type="BITSTR-MSK" Name="accumulator.msk"/>
+  <File Type="BG-BIN" Name="accumulator.bin"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-XML" Name="accumulator.xml"/>
+  <File Type="BG-BIT" Name="accumulator.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="accumulator.ncr"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="accumulator_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="accumulator_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="accumulator_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="accumulator_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="accumulator_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="accumulator_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="accumulator_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="accumulator_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="accumulator_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="accumulator_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="accumulator_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="accumulator_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="accumulator_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="accumulator_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="accumulator_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="accumulator_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="accumulator_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="accumulator_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="accumulator_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="accumulator_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="accumulator_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="accumulator_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="accumulator_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="accumulator_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="accumulator_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="accumulator_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="accumulator_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="accumulator_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="accumulator_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="accumulator_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="accumulator_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="accumulator_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="accumulator_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="accumulator_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="accumulator_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="accumulator_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="accumulator_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="accumulator_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="accumulator_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="accumulator_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="accumulator_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="accumulator_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="accumulator_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="accumulator_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="accumulator_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="accumulator_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="accumulator_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="accumulator_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="accumulator_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="accumulator_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="accumulator_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="accumulator_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="accumulator_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="accumulator.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="accumulator_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="accumulator_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="accumulator_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="accumulator_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="accumulator_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="accumulator_timing_summary_init.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="accumulator.nts"/>
+  <File Type="REPORTS-TCL" Name="accumulator_reports.tcl"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="accumulator_pld_unmask.rcdo"/>
+  <File Type="PA-TCL" Name="accumulator.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/adder_subtractor.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/adder_subtractor.v"/>
+        <Attr Name="ImportTime" Val="1789070553"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/button.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/button.v"/>
+        <Attr Name="ImportTime" Val="1790885566"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/full_adder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/full_adder.v"/>
+        <Attr Name="ImportTime" Val="1789070565"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/half_adder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/half_adder.v"/>
+        <Attr Name="ImportTime" Val="1789070572"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/hex2sseg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/hex2sseg.v"/>
+        <Attr Name="ImportTime" Val="1790276638"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/rca_nbit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/rca_nbit.v"/>
+        <Attr Name="ImportTime" Val="1789070578"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/register_load_res.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/accumulator.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/myers/Mux_B.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab3/Lab3.srcs/sources_1/imports/myers/Mux_B.v"/>
+        <Attr Name="ImportTime" Val="1789076938"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/decoder_generic.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/decoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276644"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/simple_register_load.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/simple_register_load.v"/>
+        <Attr Name="ImportTime" Val="1790885597"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/reg_file.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="accumulator"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/VIVADO/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../VIVADO/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1788465412"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

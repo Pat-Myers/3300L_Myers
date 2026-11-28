@@ -1,0 +1,350 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 25-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Nov 19 14:57:31 2026
+# Process ID         : 207254
+# Current directory  : /home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1
+# Command line       : vivado -log morse2ASCII.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source morse2ASCII.tcl
+# Log file           : /home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1/morse2ASCII.vds
+# Journal file       : /home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1/vivado.jou
+# Running On         : PatsLaptop
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 350 w/ Radeon 860M
+# CPU Frequency      : 1792.952 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 15871 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20166 MB
+# Available Virtual  : 4017 MB
+#-----------------------------------------------------------
+source morse2ASCII.tcl -notrace
+Command: synth_design -top morse2ASCII -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 207312
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2391.957 ; gain = 519.641 ; free physical = 383 ; free virtual = 2447
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'word_done_delayed', assumed default net type 'wire' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:188]
+INFO: [Synth 8-6157] synthesizing module 'morse2ASCII' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:3]
+INFO: [Synth 8-6157] synthesizing module 'morse_decoder' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:3]
+INFO: [Synth 8-6157] synthesizing module 'button' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/button_updated.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed_fsm' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed_fsm' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 1999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+WARNING: [Synth 8-7071] port 'clear' of module 'timer_parameter' is unconnected for instance 'T0' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'T0' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+WARNING: [Synth 8-7023] instance 'T0' of module 'timer_parameter' has 6 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/edge_detector.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'button' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/button_updated.v:23]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'button_debounce_edge' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:27]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'button_debounce_edge' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:27]
+WARNING: [Synth 8-7023] instance 'button_debounce_edge' of module 'button' has 7 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:27]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized0' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 14999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized0' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'press_timer' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:35]
+WARNING: [Synth 8-7023] instance 'press_timer' of module 'timer_parameter' has 6 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:35]
+INFO: [Synth 8-6157] synthesizing module 'udl_counter' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'udl_counter' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'gap_timer' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:53]
+WARNING: [Synth 8-7023] instance 'gap_timer' of module 'timer_parameter' has 6 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:53]
+INFO: [Synth 8-6157] synthesizing module 'shift_reg5b' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/5b_shift_reg.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'shift_reg5b' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/5b_shift_reg.v:3]
+INFO: [Synth 8-6157] synthesizing module 'udl_counter__parameterized0' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+	Parameter BITS bound to: 3 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'udl_counter__parameterized0' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+INFO: [Synth 8-6157] synthesizing module 'sseg_driver_m' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized1' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized1' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized2' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized2' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'decoder_generic' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'decoder_generic' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6157] synthesizing module 'hex2sseg' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'hex2sseg' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mux6b_8to1' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/mux6b_8to1.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'mux6b_8to1' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'sseg_driver_m' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6157] synthesizing module 'dFF' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/dFF.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'dFF' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/dFF.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'morse_decoder' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:3]
+WARNING: [Synth 8-689] width (5) of port connection 'symbol_out' does not match port width (3) of module 'morse_decoder' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:29]
+WARNING: [Synth 8-689] width (3) of port connection 'symbol_count_out' does not match port width (5) of module 'morse_decoder' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:30]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'FIFO_advance_pedge' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:33]
+WARNING: [Synth 8-7071] port 'n_edge' of module 'button' is unconnected for instance 'FIFO_advance_pedge' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:33]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'FIFO_advance_pedge' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:33]
+WARNING: [Synth 8-7023] instance 'FIFO_advance_pedge' of module 'button' has 7 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:33]
+INFO: [Synth 8-6157] synthesizing module 'mux8b_2to1' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/mux8b_2to1.v:3]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/mux8b_2to1.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'mux8b_2to1' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/mux8b_2to1.v:3]
+WARNING: [Synth 8-689] width (3) of port connection 'sel' does not match port width (1) of module 'mux8b_2to1' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:44]
+INFO: [Synth 8-6157] synthesizing module 'synch_rom' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/synch_rom.v:3]
+INFO: [Synth 8-3876] $readmem data file 'morse2ASCII_lut.mem' is read successfully [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/synch_rom.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'synch_rom' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/synch_rom.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fifo_generator_0' [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1/.Xil/Vivado-207254-PatsLaptop/realtime/fifo_generator_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fifo_generator_0' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1/.Xil/Vivado-207254-PatsLaptop/realtime/fifo_generator_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'morse2ASCII' (0#1) [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v:3]
+WARNING: [Synth 8-7137] Register Q_reg in module shift_reg5b has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/5b_shift_reg.v:11]
+WARNING: [Synth 8-7137] Register current_state_reg in module morse_decoder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:39]
+WARNING: [Synth 8-3848] Net w_done_delayed in module/entity morse_decoder does not have driver. [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v:7]
+WARNING: [Synth 8-7129] Port w_done_delayed in module morse_decoder is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2483.926 ; gain = 611.609 ; free physical = 389 ; free virtual = 2456
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2498.770 ; gain = 626.453 ; free physical = 389 ; free virtual = 2456
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2498.770 ; gain = 626.453 ; free physical = 389 ; free virtual = 2456
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2498.770 ; gain = 0.000 ; free physical = 389 ; free virtual = 2456
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.gen/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'FIFO_buffer'
+Finished Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.gen/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'FIFO_buffer'
+Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+Finished Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/morse2ASCII_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/morse2ASCII_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2608.508 ; gain = 0.000 ; free physical = 340 ; free virtual = 2407
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2608.543 ; gain = 0.000 ; free physical = 339 ; free virtual = 2406
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2608.543 ; gain = 736.227 ; free physical = 340 ; free virtual = 2406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2616.512 ; gain = 744.195 ; free physical = 340 ; free virtual = 2406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2616.512 ; gain = 744.195 ; free physical = 340 ; free virtual = 2406
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      s0 |                               10 |                               00
+                      s1 |                               11 |                               01
+                      s2 |                               01 |                               10
+                      s3 |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2616.512 ; gain = 744.195 ; free physical = 335 ; free virtual = 2403
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   24 Bit       Adders := 2     
+	   2 Input   21 Bit       Adders := 2     
+	   2 Input   18 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 4     
+	   2 Input    3 Bit       Adders := 4     
++---XORs : 
+	   2 Input      8 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               24 Bit    Registers := 2     
+	               21 Bit    Registers := 2     
+	               18 Bit    Registers := 2     
+	                8 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 4     
+	                1 Bit    Registers := 3     
++---ROMs : 
+	                    ROMs := 1     
++---Muxes : 
+	   2 Input   24 Bit        Muxes := 4     
+	   2 Input   21 Bit        Muxes := 4     
+	   2 Input   18 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 3     
+	   3 Input    4 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 4     
+	   4 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 13    
+	   2 Input    1 Bit        Muxes := 9     
+	   8 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2616.512 ; gain = 744.195 ; free physical = 319 ; free virtual = 2391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2684.512 ; gain = 812.195 ; free physical = 201 ; free virtual = 2273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2684.512 ; gain = 812.195 ; free physical = 201 ; free virtual = 2273
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance morse_ascii_lut/data_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2695.535 ; gain = 823.219 ; free physical = 193 ; free virtual = 2265
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2900.348 ; gain = 1028.031 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2900.348 ; gain = 1028.031 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2900.348 ; gain = 1028.031 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2900.348 ; gain = 1028.031 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2903.316 ; gain = 1031.000 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2903.316 ; gain = 1031.000 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------+----------+
+|      |BlackBox name    |Instances |
++------+-----------------+----------+
+|1     |fifo_generator_0 |         1|
++------+-----------------+----------+
+
+Report Cell Usage: 
++------+---------------+------+
+|      |Cell           |Count |
++------+---------------+------+
+|1     |fifo_generator |     1|
+|2     |BUFG           |     1|
+|3     |CARRY4         |    27|
+|4     |LUT1           |     9|
+|5     |LUT2           |    48|
+|6     |LUT3           |    18|
+|7     |LUT4           |    14|
+|8     |LUT5           |    26|
+|9     |LUT6           |    69|
+|10    |MUXF7          |     1|
+|11    |RAMB18E1       |     1|
+|12    |FDCE           |   132|
+|13    |FDPE           |     2|
+|14    |IBUF           |     4|
+|15    |OBUF           |    17|
++------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2903.316 ; gain = 1031.000 ; free physical = 320 ; free virtual = 2317
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2903.316 ; gain = 921.227 ; free physical = 320 ; free virtual = 2317
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2903.324 ; gain = 1031.000 ; free physical = 320 ; free virtual = 2317
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2903.324 ; gain = 0.000 ; free physical = 320 ; free virtual = 2317
+INFO: [Netlist 29-17] Analyzing 29 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2959.344 ; gain = 0.000 ; free physical = 463 ; free virtual = 2460
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 5ffc1b3f
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+69 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:16 . Memory (MB): peak = 2959.379 ; gain = 1248.180 ; free physical = 463 ; free virtual = 2460
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1960.186; main = 1960.186; forked = 275.463
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3661.879; main = 2959.348; forked = 1037.363
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2983.355 ; gain = 0.000 ; free physical = 463 ; free virtual = 2460
+INFO: [Common 17-1381] The checkpoint '/home/pmyers/Documents/F26files/3300/lab11_Morse2ASCII/lab11_Morse2ASCII.runs/synth_1/morse2ASCII.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file morse2ASCII_utilization_synth.rpt -pb morse2ASCII_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 14:57:50 2026...

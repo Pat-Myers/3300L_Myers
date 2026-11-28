@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1790286847">
+  <File Type="VDS-TIMING-PB" Name="simple_calc_first_sseg_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="simple_calc_first_sseg_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="simple_calc_first_sseg.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="simple_calc_first_sseg_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="simple_calc_first_sseg_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="simple_calc_first_sseg_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="simple_calc_first_sseg.vds"/>
+  <File Type="REPORTS-TCL" Name="simple_calc_first_sseg_reports.tcl"/>
+  <File Type="PA-TCL" Name="simple_calc_first_sseg.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/new/DoubleDabble.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/new/DoubleDabble.v"/>
+        <Attr Name="ImportTime" Val="1789615203"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/myers/Mux_B.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/myers/Mux_B.v"/>
+        <Attr Name="ImportTime" Val="1789076938"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/add3.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/new/add3.v"/>
+        <Attr Name="ImportTime" Val="1789612936"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/adder_subtractor.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/Downloads/adder_subtractor.v"/>
+        <Attr Name="ImportTime" Val="1789070553"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/csa_multiplier.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/new/csa_multiplier.v"/>
+        <Attr Name="ImportTime" Val="1789075874"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/decoder_generic.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/decoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276644"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/full_adder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/Downloads/full_adder.v"/>
+        <Attr Name="ImportTime" Val="1789070565"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/half_adder.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/Downloads/half_adder.v"/>
+        <Attr Name="ImportTime" Val="1789070572"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/hex2sseg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/hex2sseg.v"/>
+        <Attr Name="ImportTime" Val="1790276638"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/mq4bit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/new/mq4bit.v"/>
+        <Attr Name="ImportTime" Val="1789073918"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/mux_4x1_nbit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/mux_4x1_nbit.v"/>
+        <Attr Name="ImportTime" Val="1790284502"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/rca_nbit.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/imports/Downloads/rca_nbit.v"/>
+        <Attr Name="ImportTime" Val="1789070578"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/simpleCalc.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/new/simpleCalc.v"/>
+        <Attr Name="ImportTime" Val="1789691136"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/simple_calc_first_sseg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/first_sseg_driver.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/priority_encoder_generic.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/priority_encoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276651"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/prior_encoder_test.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/TOP.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Bin2BCD/Bin2BCD.srcs/sources_1/new/TOP.v"/>
+        <Attr Name="ImportTime" Val="1789685722"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="simple_calc_first_sseg"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../repo/3300L_Myers_An/lab1/myers/constraints/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1789080961"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

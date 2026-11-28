@@ -1,0 +1,327 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 25-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Nov 12 12:59:14 2026
+# Process ID         : 318538
+# Current directory  : /home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.runs/synth_1
+# Command line       : vivado -log Item_FSM.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Item_FSM.tcl
+# Log file           : /home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.runs/synth_1/Item_FSM.vds
+# Journal file       : /home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.runs/synth_1/vivado.jou
+# Running On         : PatsLaptop
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 350 w/ Radeon 860M
+# CPU Frequency      : 4977.463 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 15871 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20166 MB
+# Available Virtual  : 9323 MB
+#-----------------------------------------------------------
+source Item_FSM.tcl -notrace
+Command: synth_design -top Item_FSM -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 318593
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2382.410 ; gain = 516.062 ; free physical = 733 ; free virtual = 7558
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Item_FSM' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:3]
+INFO: [Synth 8-6157] synthesizing module 'button' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/button_updated.v:3]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed_fsm' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed_fsm' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 1999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'T0' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+WARNING: [Synth 8-7023] instance 'T0' of module 'timer_parameter' has 5 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/edge_detector.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'button' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/button_updated.v:3]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'nickel_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:22]
+WARNING: [Synth 8-7071] port 'n_edge' of module 'button' is unconnected for instance 'nickel_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:22]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'nickel_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:22]
+WARNING: [Synth 8-7023] instance 'nickel_debouncer' of module 'button' has 7 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:22]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'dime_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:29]
+WARNING: [Synth 8-7071] port 'n_edge' of module 'button' is unconnected for instance 'dime_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:29]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'dime_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:29]
+WARNING: [Synth 8-7023] instance 'dime_debouncer' of module 'button' has 7 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:29]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'quarter_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:36]
+WARNING: [Synth 8-7071] port 'n_edge' of module 'button' is unconnected for instance 'quarter_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:36]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'quarter_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:36]
+WARNING: [Synth 8-7023] instance 'quarter_debouncer' of module 'button' has 7 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:36]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'take_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:43]
+WARNING: [Synth 8-7071] port 'n_edge' of module 'button' is unconnected for instance 'take_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:43]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'take_debouncer' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:43]
+WARNING: [Synth 8-7023] instance 'take_debouncer' of module 'button' has 7 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:43]
+INFO: [Synth 8-6157] synthesizing module 'DoubleDabble' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/DoubleDabble.v:3]
+INFO: [Synth 8-6157] synthesizing module 'add3' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/add3.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'add3' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/add3.v:3]
+WARNING: [Synth 8-689] width (35) of port connection 'A' does not match port width (4) of module 'add3' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/DoubleDabble.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'DoubleDabble' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/DoubleDabble.v:3]
+INFO: [Synth 8-6157] synthesizing module 'sseg_driver_m' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized0' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized0' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized1' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized1' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'decoder_generic' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'decoder_generic' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6157] synthesizing module 'hex2sseg' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'hex2sseg' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mux6b_8to1' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/mux6b_8to1.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'mux6b_8to1' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'sseg_driver_m' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6157] synthesizing module 'rgb_driver' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/rgb_driver.v:23]
+INFO: [Synth 8-6157] synthesizing module 'pwm_improved' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/pwm_improved.v:23]
+	Parameter R bound to: 8 - type: integer 
+	Parameter TIMER_BITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'timer_input' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_input.v:23]
+	Parameter BITS bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_input' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/timer_input.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'pwm_improved' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/pwm_improved.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'rgb_driver' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/Downloads/rgb_driver.v:23]
+WARNING: [Synth 8-689] width (8) of port connection 'red_duty' does not match port width (9) of module 'rgb_driver' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:233]
+WARNING: [Synth 8-689] width (8) of port connection 'green_duty' does not match port width (9) of module 'rgb_driver' [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:234]
+INFO: [Synth 8-6155] done synthesizing module 'Item_FSM' (0#1) [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:3]
+WARNING: [Synth 8-7137] Register current_state_reg in module Item_FSM has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/new/Item_FSM.v:53]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2470.379 ; gain = 604.031 ; free physical = 616 ; free virtual = 7442
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2482.254 ; gain = 615.906 ; free physical = 616 ; free virtual = 7442
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2482.254 ; gain = 615.906 ; free physical = 616 ; free virtual = 7442
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2482.254 ; gain = 0.000 ; free physical = 616 ; free virtual = 7442
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+Finished Parsing XDC File [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Item_FSM_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Item_FSM_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2597.023 ; gain = 0.000 ; free physical = 600 ; free virtual = 7426
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2597.059 ; gain = 0.000 ; free physical = 600 ; free virtual = 7426
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2597.059 ; gain = 730.711 ; free physical = 609 ; free virtual = 7436
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2605.027 ; gain = 738.680 ; free physical = 609 ; free virtual = 7436
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2605.027 ; gain = 738.680 ; free physical = 609 ; free virtual = 7436
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      s0 |                               10 |                               00
+                      s1 |                               11 |                               01
+                      s2 |                               01 |                               10
+                      s3 |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2605.027 ; gain = 738.680 ; free physical = 606 ; free virtual = 7433
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   21 Bit       Adders := 4     
+	   2 Input   18 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 6     
+	   2 Input    4 Bit       Adders := 14    
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
++---Registers : 
+	               21 Bit    Registers := 4     
+	               18 Bit    Registers := 1     
+	                8 Bit    Registers := 6     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 13    
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 4     
+	  11 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 19    
+	   2 Input    3 Bit        Muxes := 8     
+	   3 Input    3 Bit        Muxes := 2     
+	  11 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 26    
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+	  11 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2613.027 ; gain = 746.680 ; free physical = 586 ; free virtual = 7418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2677.027 ; gain = 810.680 ; free physical = 476 ; free virtual = 7308
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2678.027 ; gain = 811.680 ; free physical = 476 ; free virtual = 7308
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2688.051 ; gain = 821.703 ; free physical = 468 ; free virtual = 7300
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 290 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 290 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 290 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 290 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 291 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 291 ; free virtual = 7122
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    27|
+|3     |LUT1   |    13|
+|4     |LUT2   |   108|
+|5     |LUT3   |    18|
+|6     |LUT4   |    37|
+|7     |LUT5   |    17|
+|8     |LUT6   |    51|
+|9     |FDCE   |   156|
+|10    |FDPE   |     4|
+|11    |IBUF   |     6|
+|12    |OBUF   |    23|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.863 ; gain = 1026.516 ; free physical = 291 ; free virtual = 7122
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.863 ; gain = 911.711 ; free physical = 291 ; free virtual = 7122
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 2892.871 ; gain = 1026.516 ; free physical = 291 ; free virtual = 7122
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2892.871 ; gain = 0.000 ; free physical = 290 ; free virtual = 7122
+INFO: [Netlist 29-17] Analyzing 27 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2948.891 ; gain = 0.000 ; free physical = 405 ; free virtual = 7237
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ba223820
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+55 Infos, 22 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:17 . Memory (MB): peak = 2948.926 ; gain = 1238.727 ; free physical = 406 ; free virtual = 7238
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1972.472; main = 1972.472; forked = 279.728
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3650.402; main = 2948.895; forked = 1037.371
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2972.902 ; gain = 0.000 ; free physical = 406 ; free virtual = 7238
+INFO: [Common 17-1381] The checkpoint '/home/pmyers/Documents/F26files/3300/Lab9VendingMachine/Lab9VendingMachine.runs/synth_1/Item_FSM.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Item_FSM_utilization_synth.rpt -pb Item_FSM_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 12 12:59:33 2026...

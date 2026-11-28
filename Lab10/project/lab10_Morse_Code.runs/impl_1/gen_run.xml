@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1795121339">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="morse_decoder_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="morse_decoder_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="morse_decoder.vdi"/>
+  <File Type="BG-DRC" Name="morse_decoder.drc"/>
+  <File Type="BG-BGN" Name="morse_decoder.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="morse_decoder.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="morse_decoder.ltx"/>
+  <File Type="PL-LTX-FILE" Name="morse_decoder_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="morse_decoder_boot.ltx"/>
+  <File Type="LTX-FILE" Name="morse_decoder.ltx"/>
+  <File Type="PL-BIF-FILE" Name="morse_decoder_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="morse_decoder_boot.bif"/>
+  <File Type="BIF-FILE" Name="morse_decoder.bif"/>
+  <File Type="MMI-FILE" Name="morse_decoder.mmi"/>
+  <File Type="RBD_FILE" Name="morse_decoder.rbd"/>
+  <File Type="NPI_FILE" Name="morse_decoder.npi"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="morse_decoder_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="morse_decoder_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="morse_decoder_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="morse_decoder_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="morse_decoder_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="morse_decoder_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="morse_decoder_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="morse_decoder_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="morse_decoder_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="morse_decoder_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="morse_decoder_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="morse_decoder_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="morse_decoder_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="morse_decoder_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="morse_decoder.rcdo"/>
+  <File Type="RNPI_FILE" Name="morse_decoder.rnpi"/>
+  <File Type="CFI_FILE" Name="morse_decoder.cfi"/>
+  <File Type="RCFI_FILE" Name="morse_decoder.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="morse_decoder_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="morse_decoder_boot.pdi"/>
+  <File Type="PDI-FILE" Name="morse_decoder.pdi"/>
+  <File Type="BITSTR-MMI" Name="morse_decoder.mmi"/>
+  <File Type="BITSTR-BMM" Name="morse_decoder_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="morse_decoder.nky"/>
+  <File Type="BITSTR-RBT" Name="morse_decoder.rbt"/>
+  <File Type="BITSTR-MSK" Name="morse_decoder.msk"/>
+  <File Type="BG-BIN" Name="morse_decoder.bin"/>
+  <File Type="BG-WRITE-BITSTREAM-XML" Name="write_bitstream.xml"/>
+  <File Type="BG-XML" Name="morse_decoder.xml"/>
+  <File Type="BG-BIT" Name="morse_decoder.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="morse_decoder.ncr"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="morse_decoder_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="morse_decoder_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="morse_decoder_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="morse_decoder_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="morse_decoder_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="morse_decoder_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="morse_decoder_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="morse_decoder_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="morse_decoder_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="morse_decoder_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="morse_decoder_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="morse_decoder_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="morse_decoder_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="morse_decoder_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="morse_decoder_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="morse_decoder_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="morse_decoder_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="morse_decoder_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="morse_decoder_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="morse_decoder_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="morse_decoder_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="morse_decoder_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="morse_decoder_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="morse_decoder_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="morse_decoder_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="morse_decoder_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="morse_decoder_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="morse_decoder_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="morse_decoder_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="morse_decoder_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="morse_decoder_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="morse_decoder_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="morse_decoder_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="morse_decoder_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="morse_decoder_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="morse_decoder_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="morse_decoder_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="morse_decoder_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="morse_decoder_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="morse_decoder_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="morse_decoder_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="morse_decoder_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="morse_decoder_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="morse_decoder_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="morse_decoder_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="morse_decoder_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="morse_decoder_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="morse_decoder_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="morse_decoder_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="morse_decoder_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="morse_decoder_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="morse_decoder_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="morse_decoder_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="morse_decoder.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="morse_decoder_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="morse_decoder_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="morse_decoder_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="morse_decoder_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="morse_decoder_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="morse_decoder_timing_summary_init.rpt"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="morse_decoder.nts"/>
+  <File Type="REPORTS-TCL" Name="morse_decoder_reports.tcl"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="morse_decoder_pld_unmask.rcdo"/>
+  <File Type="PA-TCL" Name="morse_decoder.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/5b_shift_reg.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/button_updated.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/button_updated.v"/>
+        <Attr Name="ImportTime" Val="1793915088"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/debouncer_delayed.v"/>
+        <Attr Name="ImportTime" Val="1793307551"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/debouncer_delayed_fsm.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/debouncer_delayed_fsm.v"/>
+        <Attr Name="ImportTime" Val="1793307547"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/decoder_generic.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/decoder_generic.v"/>
+        <Attr Name="ImportTime" Val="1790276644"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/edge_detector.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/edge_detector.v"/>
+        <Attr Name="ImportTime" Val="1793915204"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/hex2sseg.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/hex2sseg.v"/>
+        <Attr Name="ImportTime" Val="1790276638"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/mux6b_8to1.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/mux6b_8to1.v"/>
+        <Attr Name="ImportTime" Val="1791437399"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/sseg_driver_m.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab9VendingMachine/Lab9VendingMachine.srcs/sources_1/imports/new/sseg_driver_m.v"/>
+        <Attr Name="ImportTime" Val="1791439755"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/timer_parameter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/timer_parameter.v"/>
+        <Attr Name="ImportTime" Val="1791418112"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Downloads/udl_counter.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../../Downloads/udl_counter.v"/>
+        <Attr Name="ImportTime" Val="1791418146"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/morse_decoder.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="morse_decoder"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../Lab9VendingMachine/Lab9VendingMachine.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1794516348"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2026"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

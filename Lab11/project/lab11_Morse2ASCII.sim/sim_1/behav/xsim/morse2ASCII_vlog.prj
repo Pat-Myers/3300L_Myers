@@ -1,0 +1,23 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../2026.1/data/rsb/busdef" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/new/5b_shift_reg.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/button_updated.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/new/dFF.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/decoder_generic.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/edge_detector.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/hex2sseg.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/new/morse_decoder.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/new/mux6b_8to1.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/new/sseg_driver_m.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/synch_rom.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/timer_parameter.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/imports/Downloads/udl_counter.v" \
+"../../../../lab11_Morse2ASCII.srcs/sources_1/new/morse2ASCII.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

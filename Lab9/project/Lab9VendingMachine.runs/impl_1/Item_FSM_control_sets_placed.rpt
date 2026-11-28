@@ -1,0 +1,89 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Thu Nov 12 12:59:44 2026
+| Host         : PatsLaptop running 64-bit Ubuntu 24.04.5 LTS
+| Command      : report_control_sets -verbose -file Item_FSM_control_sets_placed.rpt
+| Design       : Item_FSM
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    11 |
+|    Minimum number of control sets                        |    11 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    56 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    11 |
+| >= 0 to < 4        |     4 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     5 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |              58 |           25 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             102 |           32 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+---------------------------------+----------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |          Enable Signal          |            Set/Reset Signal            | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+---------------------------------+----------------------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG |                                 | quarter_debouncer/DD0/FSM0/timer_reset |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG |                                 | nickel_debouncer/DD0/FSM0/timer_reset  |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG |                                 | dime_debouncer/DD0/FSM0/timer_reset    |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG |                                 | take_debouncer/DD0/FSM0/timer_reset    |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | led_driver/RED/timer0/sel       | led_driver/GREEN/timer0/resetn         |                4 |              9 |         2.25 |
+|  clk_IBUF_BUFG | led_driver/GREEN/timer0/E[0]    | led_driver/GREEN/timer0/resetn         |                5 |              9 |         1.80 |
+|  clk_IBUF_BUFG | dime_debouncer/DD0/FSM0/E[0]    | dime_debouncer/DD0/FSM0/timer_reset    |                7 |             21 |         3.00 |
+|  clk_IBUF_BUFG | quarter_debouncer/DD0/FSM0/E[0] | quarter_debouncer/DD0/FSM0/timer_reset |                5 |             21 |         4.20 |
+|  clk_IBUF_BUFG | nickel_debouncer/DD0/FSM0/E[0]  | nickel_debouncer/DD0/FSM0/timer_reset  |                5 |             21 |         4.20 |
+|  clk_IBUF_BUFG | take_debouncer/DD0/FSM0/E[0]    | take_debouncer/DD0/FSM0/timer_reset    |                6 |             21 |         3.50 |
+|  clk_IBUF_BUFG |                                 | led_driver/GREEN/timer0/resetn         |               21 |             54 |         2.57 |
++----------------+---------------------------------+----------------------------------------+------------------+----------------+--------------+
+
+

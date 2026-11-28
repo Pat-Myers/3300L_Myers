@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Bin2BCD/Bin2BCD.srcs/sources_1/new/DoubleDabble.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DoubleDabble
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Bin2BCD/Bin2BCD.srcs/sim_1/new/DoubleDabbleSIM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DoubleDabbleSIM

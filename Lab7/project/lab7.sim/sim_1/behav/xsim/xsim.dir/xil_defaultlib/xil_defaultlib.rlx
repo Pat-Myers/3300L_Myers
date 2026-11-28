@@ -1,0 +1,11 @@
+0.7
+2020.2
+Jun 16 2026
+11:12:08
+/home/pmyers/Documents/F26files/3300/lab7/lab7.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sim_1/new/FSM_Sim.v,1793301058,verilog,,,,FSM_Sim,,,../../../../../../../2026.1/data/rsb/busdef,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sim_1/new/conseq_sequence_sim.v,1793303562,verilog,,,,conseq_sequence_sim,,,../../../../../../../2026.1/data/rsb/busdef,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/FSM_Top.v,1793252140,verilog,,/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/dual_sequence_detector.v,,FSM_Top,,,../../../../../../../2026.1/data/rsb/busdef,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/conseq_sequence.v,1793303129,verilog,,/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sim_1/new/conseq_sequence_sim.v,,conseq_sequence,,,../../../../../../../2026.1/data/rsb/busdef,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/dual_sequence_detector.v,1793245937,verilog,,/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/even_odd_conseq00.v,,dual_sequence_detector,,,../../../../../../../2026.1/data/rsb/busdef,,,,,
+/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/even_odd_conseq00.v,1793253132,verilog,,/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sim_1/new/FSM_Sim.v,,even_odd_conseq00,,,../../../../../../../2026.1/data/rsb/busdef,,,,,

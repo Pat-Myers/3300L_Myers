@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="stopwatch_sim_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="stopwatch_sim" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="899.321 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,020.136 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="155"></NameColumnWidth>
+      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="34" />
+   <wvobject type="logic" fp_name="/stopwatch_sim/resetn">
+      <obj_property name="ElementShortName">resetn</obj_property>
+      <obj_property name="ObjectShortName">resetn</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/start_stop">
+      <obj_property name="ElementShortName">start_stop</obj_property>
+      <obj_property name="ObjectShortName">start_stop</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_counter/enable">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_counter/Q">
+      <obj_property name="ElementShortName">Q[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_counter/done">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_counter/Q_reg">
+      <obj_property name="ElementShortName">Q_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_counter/Q_next">
+      <obj_property name="ElementShortName">Q_next[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_next[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/second_counter/reset_n">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/second_counter/enable">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/second_counter/Q">
+      <obj_property name="ElementShortName">Q[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/second_counter/done">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/second_counter/Q_reg">
+      <obj_property name="ElementShortName">Q_reg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_reg[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/second_counter/Q_next">
+      <obj_property name="ElementShortName">Q_next[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_next[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_timer/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_timer/reset_n">
+      <obj_property name="ElementShortName">reset_n</obj_property>
+      <obj_property name="ObjectShortName">reset_n</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_timer/enable">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_timer/Q">
+      <obj_property name="ElementShortName">Q[2:0]</obj_property>
+      <obj_property name="ObjectShortName">Q[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/hundredth_timer/done">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_timer/Q_reg">
+      <obj_property name="ElementShortName">Q_reg[2:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_reg[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_timer/Q_next">
+      <obj_property name="ElementShortName">Q_next[2:0]</obj_property>
+      <obj_property name="ObjectShortName">Q_next[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/resetn">
+      <obj_property name="ElementShortName">resetn</obj_property>
+      <obj_property name="ObjectShortName">resetn</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/startStop">
+      <obj_property name="ElementShortName">startStop</obj_property>
+      <obj_property name="ObjectShortName">startStop</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/dp_ctrl">
+      <obj_property name="ElementShortName">dp_ctrl</obj_property>
+      <obj_property name="ObjectShortName">dp_ctrl</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/resetn_db">
+      <obj_property name="ElementShortName">resetn_db</obj_property>
+      <obj_property name="ObjectShortName">resetn_db</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/startStop_db">
+      <obj_property name="ElementShortName">startStop_db</obj_property>
+      <obj_property name="ObjectShortName">startStop_db</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/start_enable">
+      <obj_property name="ElementShortName">start_enable</obj_property>
+      <obj_property name="ObjectShortName">start_enable</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/timer_scan">
+      <obj_property name="ElementShortName">timer_scan</obj_property>
+      <obj_property name="ObjectShortName">timer_scan</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/second_scan">
+      <obj_property name="ElementShortName">second_scan</obj_property>
+      <obj_property name="ObjectShortName">second_scan</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/stopwatch_sim/uut/minute_scan">
+      <obj_property name="ElementShortName">minute_scan</obj_property>
+      <obj_property name="ObjectShortName">minute_scan</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/hundredth_bcd">
+      <obj_property name="ElementShortName">hundredth_bcd[11:0]</obj_property>
+      <obj_property name="ObjectShortName">hundredth_bcd[11:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/second_bcd">
+      <obj_property name="ElementShortName">second_bcd[11:0]</obj_property>
+      <obj_property name="ObjectShortName">second_bcd[11:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/stopwatch_sim/uut/minute_bcd">
+      <obj_property name="ElementShortName">minute_bcd[11:0]</obj_property>
+      <obj_property name="ObjectShortName">minute_bcd[11:0]</obj_property>
+   </wvobject>
+</wave_config>

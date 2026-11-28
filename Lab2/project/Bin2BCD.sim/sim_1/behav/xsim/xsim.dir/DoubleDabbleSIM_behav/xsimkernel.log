@@ -1,0 +1,7 @@
+Running: xsim.dir/DoubleDabbleSIM_behav/xsimk -simmode gui -wdb DoubleDabbleSIM_behav.wdb -simrunnum 0 -socket 44639
+Design successfully loaded
+Design Loading Memory Usage: 207372 KB (Peak: 209224 KB)
+Design Loading CPU Usage: 570 ms
+Simulation completed
+Simulation Memory Usage: 354644 KB (Peak: 420180 KB)
+Simulation CPU Usage: 610 ms

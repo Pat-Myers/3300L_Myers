@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Oct 29 12:45:54 2026
+# Process ID         : 316506
+# Current directory  : /home/pmyers/Documents/F26files/3300/lab7/lab7.runs/synth_1
+# Command line       : vivado -log conseq_sequence.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source conseq_sequence.tcl
+# Log file           : /home/pmyers/Documents/F26files/3300/lab7/lab7.runs/synth_1/conseq_sequence.vds
+# Journal file       : /home/pmyers/Documents/F26files/3300/lab7/lab7.runs/synth_1/vivado.jou
+# Running On         : PatsLaptop
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 350 w/ Radeon 860M
+# CPU Frequency      : 2039.231 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 15871 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20166 MB
+# Available Virtual  : 6922 MB
+#-----------------------------------------------------------
+source conseq_sequence.tcl -notrace

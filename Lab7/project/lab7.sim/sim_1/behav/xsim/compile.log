@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sources_1/new/conseq_sequence.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conseq_sequence
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/lab7/lab7.srcs/sim_1/new/conseq_sequence_sim.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conseq_sequence_sim

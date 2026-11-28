@@ -1,0 +1,318 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 25-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Nov 19 12:49:00 2026
+# Process ID         : 109602
+# Current directory  : /home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.runs/synth_1
+# Command line       : vivado -log morse_decoder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source morse_decoder.tcl
+# Log file           : /home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.runs/synth_1/morse_decoder.vds
+# Journal file       : /home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.runs/synth_1/vivado.jou
+# Running On         : PatsLaptop
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 350 w/ Radeon 860M
+# CPU Frequency      : 2559.811 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 15871 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 20166 MB
+# Available Virtual  : 6989 MB
+#-----------------------------------------------------------
+source morse_decoder.tcl -notrace
+Command: synth_design -top morse_decoder -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 109657
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2383.074 ; gain = 516.727 ; free physical = 264 ; free virtual = 5795
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'morse_decoder' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:3]
+INFO: [Synth 8-6157] synthesizing module 'button' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/button_updated.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer_delayed_fsm' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed_fsm' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed_fsm.v:23]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 1999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+WARNING: [Synth 8-7071] port 'clear' of module 'timer_parameter' is unconnected for instance 'T0' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'T0' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+WARNING: [Synth 8-7023] instance 'T0' of module 'timer_parameter' has 6 connections declared, but only 4 given [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer_delayed' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/debouncer_delayed.v:23]
+INFO: [Synth 8-6157] synthesizing module 'edge_detector' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/edge_detector.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'edge_detector' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/edge_detector.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'button' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/button_updated.v:23]
+WARNING: [Synth 8-7071] port 'debounced' of module 'button' is unconnected for instance 'button_debounce_edge' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:26]
+WARNING: [Synth 8-7071] port '_edge' of module 'button' is unconnected for instance 'button_debounce_edge' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:26]
+WARNING: [Synth 8-7023] instance 'button_debounce_edge' of module 'button' has 7 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:26]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized0' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 14999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized0' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'press_timer' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:34]
+WARNING: [Synth 8-7023] instance 'press_timer' of module 'timer_parameter' has 6 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:34]
+INFO: [Synth 8-6157] synthesizing module 'udl_counter' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'udl_counter' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+WARNING: [Synth 8-7071] port 'Q' of module 'timer_parameter' is unconnected for instance 'gap_timer' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:52]
+WARNING: [Synth 8-7023] instance 'gap_timer' of module 'timer_parameter' has 6 connections declared, but only 5 given [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:52]
+INFO: [Synth 8-6157] synthesizing module 'shift_reg5b' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/5b_shift_reg.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'shift_reg5b' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/5b_shift_reg.v:3]
+INFO: [Synth 8-6157] synthesizing module 'udl_counter__parameterized0' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+	Parameter BITS bound to: 3 - type: integer 
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'udl_counter__parameterized0' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/udl_counter.v:23]
+INFO: [Synth 8-6157] synthesizing module 'sseg_driver_m' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized1' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized1' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'timer_parameter__parameterized2' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+	Parameter FINAL_VALUE bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_parameter__parameterized2' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/timer_parameter.v:3]
+INFO: [Synth 8-6157] synthesizing module 'decoder_generic' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'decoder_generic' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/decoder_generic.v:23]
+INFO: [Synth 8-6157] synthesizing module 'hex2sseg' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'hex2sseg' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/Downloads/hex2sseg.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mux6b_8to1' [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-226] default block is never used [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/mux6b_8to1.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'mux6b_8to1' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/mux6b_8to1.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'sseg_driver_m' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/imports/new/sseg_driver_m.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'morse_decoder' (0#1) [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:3]
+WARNING: [Synth 8-7137] Register Q_reg in module shift_reg5b has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/5b_shift_reg.v:11]
+WARNING: [Synth 8-7137] Register current_state_reg in module morse_decoder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/sources_1/new/morse_decoder.v:38]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2471.043 ; gain = 604.695 ; free physical = 267 ; free virtual = 5740
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2482.918 ; gain = 616.570 ; free physical = 267 ; free virtual = 5739
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2482.918 ; gain = 616.570 ; free physical = 267 ; free virtual = 5739
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2482.918 ; gain = 0.000 ; free physical = 267 ; free virtual = 5740
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+Finished Parsing XDC File [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.srcs/constrs_1/imports/constraints/Nexys-A7-100T-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/morse_decoder_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/morse_decoder_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2600.688 ; gain = 0.000 ; free physical = 229 ; free virtual = 5718
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2600.723 ; gain = 0.000 ; free physical = 229 ; free virtual = 5718
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2600.723 ; gain = 734.375 ; free physical = 225 ; free virtual = 5717
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2608.691 ; gain = 742.344 ; free physical = 225 ; free virtual = 5717
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2608.691 ; gain = 742.344 ; free physical = 225 ; free virtual = 5717
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      s0 |                               10 |                               00
+                      s1 |                               11 |                               01
+                      s2 |                               01 |                               10
+                      s3 |                               00 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'debouncer_delayed_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2608.691 ; gain = 742.344 ; free physical = 221 ; free virtual = 5714
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   24 Bit       Adders := 2     
+	   2 Input   21 Bit       Adders := 1     
+	   2 Input   18 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 4     
+	   2 Input    3 Bit       Adders := 3     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               24 Bit    Registers := 2     
+	               21 Bit    Registers := 1     
+	               18 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   24 Bit        Muxes := 4     
+	   2 Input   21 Bit        Muxes := 2     
+	   2 Input   18 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 6     
+	   8 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2608.691 ; gain = 742.344 ; free physical = 193 ; free virtual = 5693
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2676.691 ; gain = 810.344 ; free physical = 170 ; free virtual = 5633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2676.691 ; gain = 810.344 ; free physical = 170 ; free virtual = 5633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2693.715 ; gain = 827.367 ; free physical = 222 ; free virtual = 5665
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    22|
+|3     |LUT1   |     6|
+|4     |LUT2   |    25|
+|5     |LUT3   |    12|
+|6     |LUT4   |    13|
+|7     |LUT5   |    78|
+|8     |LUT6   |    23|
+|9     |FDCE   |   111|
+|10    |FDPE   |     1|
+|11    |IBUF   |     3|
+|12    |OBUF   |    18|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.527 ; gain = 1026.180 ; free physical = 216 ; free virtual = 5628
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2892.527 ; gain = 908.375 ; free physical = 215 ; free virtual = 5628
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2892.535 ; gain = 1026.180 ; free physical = 215 ; free virtual = 5628
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2892.535 ; gain = 0.000 ; free physical = 215 ; free virtual = 5628
+INFO: [Netlist 29-17] Analyzing 22 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2948.555 ; gain = 0.000 ; free physical = 292 ; free virtual = 5706
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ed7a127a
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+55 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:16 . Memory (MB): peak = 2948.590 ; gain = 1233.391 ; free physical = 293 ; free virtual = 5707
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1943.596; main = 1943.596; forked = 273.771
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3654.059; main = 2948.559; forked = 1037.363
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2972.566 ; gain = 0.000 ; free physical = 292 ; free virtual = 5707
+INFO: [Common 17-1381] The checkpoint '/home/pmyers/Documents/F26files/3300/lab10_Morse_Code/lab10_Morse_Code.runs/synth_1/morse_decoder.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file morse_decoder_utilization_synth.rpt -pb morse_decoder_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 12:49:19 2026...

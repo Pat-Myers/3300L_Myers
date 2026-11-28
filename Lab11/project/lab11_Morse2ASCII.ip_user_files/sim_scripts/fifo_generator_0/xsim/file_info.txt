@@ -1,0 +1,2 @@
+fifo_generator_0.v,verilog,xil_defaultlib,../../../../lab11_Morse2ASCII.gen/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v,incdir="../../../../../../../2026.1/data/rsb/busdef"
+glbl.v,Verilog,xil_defaultlib,glbl.v

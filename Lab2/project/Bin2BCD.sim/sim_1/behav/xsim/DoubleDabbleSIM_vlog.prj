@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../2026.1/data/rsb/busdef" \
+"../../../../Bin2BCD.srcs/sources_1/new/DoubleDabble.v" \
+"../../../../Bin2BCD.srcs/sources_1/new/add3.v" \
+"../../../../Bin2BCD.srcs/sim_1/new/DoubleDabbleSIM.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
