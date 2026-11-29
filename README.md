@@ -70,4 +70,50 @@ goes here
 <br><br>Stopwatch Simulation<br>
 ![stopwatch sim](Lab6/photos/stopwatchSIM.png)
 <!-- -->
-
+Lab 7: Finite State Machines<br>
+No on board implementation. 3 FSM: Detect when a sequence appears at a serialized input, Detect whether the number of ones in an input is odd or even, and detect when the input has the same 3 inputs consecutively.<br>
+<br> FSM State Diagrams<br>
+goes here
+- [Project Folder](/Lab7/project/)
+- [Part 1 FSM Module](/Lab7/sources/FSM_Top.v)
+- [Part 2 FSM Module](/Lab7/sources/conseq_sequence.v)
+- [Part 1 Test Bench](/Lab7/simulations/FSM_Sim.v)
+<br><br>Part 1 Sim Results<br>
+![p1sr](/Lab7/photos/FSM_sim.png)
+- [Part 2 Test Bench](/Lab7/simulations/conseq_sequence_sim.v)
+<br><br>Part 2 Sim Results<br>
+![p2sr](/Lab7/photos/Sequence_sim.png)
+<!-- -->
+Lab 8: Parking Lot Occupancy<br>
+Utilizes an FSM as well as an Up Down Counter to keep count of cars entering and exiting a carpark.<br>
+<br> FSM State Diagram<br>
+goes here
+- [Project Folder](/Lab8/project/)
+- [Top Module](/Lab8/sources/car_counter.v)
+- [Dependency Modules](/Lab8/sources/Dependencies/)
+- [Constraint](/Lab8/constraints/Nexys-A7-100T-Master.xdc)
+<!-- -->
+Lab 9: Vending Machine<br>
+Uses an FSM to take coin inputs(nickel, dime, quarter) until the total adds up to at least 25 cents, at which point the device locks, a light switches from red to green to signal a the item is available, and then sends a signal to show the amount of change due.<br>
+<br>FSM State Diagram<br>
+- [Project Folder](/Lab9/project/)
+- [Top Module](/Lab9/sources/vending_machine.v)
+- [Dependency Modules](/Lab9/sources/Dependencies/)
+- [Constraint](Lab9/constraints/Nexys-A7-100T-Master.xdc)
+<!-- -->
+Lab 10: Morse Decoder<br>
+Takes a morse code input through a button and converts to binary, 0 for dot, 1 for dash, and a positional counter that helps to differentiate between a 0(no information) and a 0(dot detected).<br>
+<br>FSM State Diagram<br>
+- [Project Folder](/Lab10/project/)
+- [Top Module](/Lab10/sources/morse_decoder.v)
+- [Dependency Modules](/Lab10/sources/Dependencies/)
+- [Constraint](/Lab10/constraints/Nexys-A7-100T-Master.xdc)
+<!-- -->
+Lab 11: Morse to ASCII<br>
+Uses Lab 10 morse decoder along with FIFO module and BRAM to convert the detected morse sequence into a valid ASCII character.<br>
+<br>Block Diagram<br>
+goes here
+- [Project Folder](/Lab11/project/)
+- [Top Module](Lab11/sources/morse2ASCII.v)
+- [Dependecy Modules](Lab11/sources/Dependencies/)
+- [Constraint](Lab11/constraints/Nexys-A7-100T-Master.xdc)
