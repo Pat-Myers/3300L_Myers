@@ -1,0 +1,42 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.gen/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_generator_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/button_updated.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module button
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/dFF.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dFF
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/debouncer_delayed.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debouncer_delayed
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/debouncer_delayed_fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debouncer_delayed_fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/decoder_generic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_generic
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/edge_detector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module edge_detector
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/hex2sseg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module hex2sseg
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/morse2ASCII.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module morse2ASCII
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/morse_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module morse_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/mux6b_8to1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux6b_8to1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/mux8b_2to1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux8b_2to1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/sseg_driver_m.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sseg_driver_m
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/synch_rom.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module synch_rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/Downloads/timer_input.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer_input
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/timer_parameter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer_parameter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/udl_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module udl_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/pmyers/Documents/F26files/3300/Lab12_Morse2UART/Lab12_Morse2UART.srcs/sim_1/imports/Downloads/morse2ASCII_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module morse2ASCII_tb

@@ -1,0 +1,29 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../2026.1/data/rsb/busdef" \
+"../../../../Lab12_Morse2UART.gen/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/button_updated.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/dFF.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/debouncer_delayed.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/debouncer_delayed_fsm.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/decoder_generic.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/edge_detector.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/hex2sseg.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/morse2ASCII.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/morse_decoder.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/mux6b_8to1.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/new/mux8b_2to1.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/new/sseg_driver_m.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/synch_rom.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/Downloads/timer_input.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/timer_parameter.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart_rx.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/Downloads/uart_tx.v" \
+"../../../../Lab12_Morse2UART.srcs/sources_1/imports/sources_1/imports/Downloads/udl_counter.v" \
+"../../../../Lab12_Morse2UART.srcs/sim_1/imports/Downloads/morse2ASCII_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

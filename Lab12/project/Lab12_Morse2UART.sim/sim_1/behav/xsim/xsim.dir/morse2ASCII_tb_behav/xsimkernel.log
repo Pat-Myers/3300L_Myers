@@ -1,0 +1,4 @@
+Running: xsim.dir/morse2ASCII_tb_behav/xsimk -simmode gui -wdb morse2ASCII_tb_behav.wdb -simrunnum 0 -socket 55677
+Design successfully loaded
+Design Loading Memory Usage: 208388 KB (Peak: 210300 KB)
+Design Loading CPU Usage: 580 ms

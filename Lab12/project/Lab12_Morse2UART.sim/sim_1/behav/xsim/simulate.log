@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+morse2ASCII_tb.dut.morse_ascii_lut ROM init: rom[20]=65 rom[40]=69 rom[E0]=20
+Sending i (two dots), then e (one dot).
+170.000135 ms symbol_count=1 symbol=00000 addr=20
+470.000135 ms symbol_count=2 symbol=00000 addr=40
+620.000135 ms gap_count=1
+770.000135 ms gap_count=2
