@@ -67,8 +67,8 @@ Uses up counters and time multiplexed display driver to implement a stopwatch, w
 <!-- -->
 Lab 7: Finite State Machines<br>
 No on board implementation. 3 FSM: Detect when a sequence appears at a serialized input, Detect whether the number of ones in an input is odd or even, and detect when the input has the same 3 inputs consecutively.<br>
-<br> FSM State Diagrams<br>
-goes here
+<br> FSM State Diagram Part 3<br>
+![lab7 fsm](/Lab7/photos/Block_Diagram_Lab7.PNG)
 - [Project Folder](/Lab7/project/)
 - [Part 1 FSM Module](/Lab7/sources/FSM_Top.v)
 - [Part 2 FSM Module](/Lab7/sources/conseq_sequence.v)
@@ -81,8 +81,10 @@ goes here
 <!-- -->
 Lab 8: Parking Lot Occupancy<br>
 Utilizes an FSM as well as an Up Down Counter to keep count of cars entering and exiting a carpark.<br>
-<br> FSM State Diagram<br>
-goes here
+<br>FSM State Diagram for Entrance<br>
+![lab 8 enter fsm](/Lab8/photos/Block_Diagram_Lab8ENTERS.PNG)<br>
+<br>FSM State Diagram for Exit<br>
+![lab8 exit fsm](/Lab8/photos/Block_Diagram_Lab8EXITS.PNG)
 - [Project Folder](/Lab8/project/)
 - [Top Module](/Lab8/sources/car_counter.v)
 - [Dependency Modules](/Lab8/sources/Dependencies/)
@@ -91,6 +93,7 @@ goes here
 Lab 9: Vending Machine<br>
 Uses an FSM to take coin inputs(nickel, dime, quarter) until the total adds up to at least 25 cents, at which point the device locks, a light switches from red to green to signal a the item is available, and then sends a signal to show the amount of change due.<br>
 <br>FSM State Diagram<br>
+![lab9 fsm](/Lab9/photos/Block_Diagram_Lab9.PNG)
 - [Project Folder](/Lab9/project/)
 - [Top Module](/Lab9/sources/vending_machine.v)
 - [Dependency Modules](/Lab9/sources/Dependencies/)
@@ -99,7 +102,7 @@ Uses an FSM to take coin inputs(nickel, dime, quarter) until the total adds up t
 Lab 10: Morse Decoder<br>
 Takes a morse code input through a button and converts to binary, 0 for dot, 1 for dash, and a positional counter that helps to differentiate between a 0(no information) and a 0(dot detected).<br>
 <br>FSM State Diagram<br>
-goes here<br>
+![lab10 fsm](/Lab10/photos/Block_Diagram_Lab10MORSE.PNG)<br>
 <br>Block Diagram<br>
 ![lab10 bd](/Lab10/photos/Block_Diagram_Lab10.png)
 - [Project Folder](/Lab10/project/)
