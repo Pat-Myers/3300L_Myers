@@ -114,6 +114,17 @@ Uses Lab 10 morse decoder along with FIFO module and BRAM to convert the detecte
 <br>Block Diagram<br>
 goes here
 - [Project Folder](/Lab11/project/)
-- [Top Module](Lab11/sources/morse2ASCII.v)
-- [Dependecy Modules](Lab11/sources/Dependencies/)
-- [Constraint](Lab11/constraints/Nexys-A7-100T-Master.xdc)
+- [Top Module](/Lab11/sources/morse2ASCII.v)
+- [Dependecy Modules](/Lab11/sources/Dependencies/)
+- [Constraint](/Lab11/constraints/Nexys-A7-100T-Master.xdc)
+<!-- -->
+Lab 12: Morse to UART<br>
+Building off of labs 10 and 11, connect the Morse decoder through the USB using UART. Sends ASCII characters to a terminal connected to your USB port.<br>
+<br>Block Diagram<br>
+- [Project Folder](/Lab12/project/)
+- [Top Module](/Lab12/sources/morse2ASCII.v)
+- [Dependency Modules](/Lab12/sources/Dependencies)
+- [Constraint](/Lab12/constraints/Nexys-A7-100T-Master.xdc)
+- [Test Bench](/Lab12/simulations/morse2ASCII_tb.v)
+<br><br>Test Bench Results<br>
+![TB](/Lab12/photos/TB_Console_output.png)
