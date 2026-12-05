@@ -8,8 +8,6 @@ Created a 3 bit 4 to 1 multiplexer by instantiating a multiplexer module.<br>
 <!-- -->
 Lab 1: Multiplier and Calculator<br>
 4-bit carry-save array multiplier out of full adders. Combined into a multiplexed calculator that can either add or multiply 2 4 bit numbers for an 8 bit result.<br>
-<br> Block Diagram<br>
-goes here
 - [Project Folder](/Lab1/project/)
 - [Top Module](/Lab1/sources/Top.v)
 - [Dependency Modules](/Lab1/sources/Dependencies/)
@@ -20,8 +18,8 @@ goes here
 <!-- -->
 Lab 2: Binary to BCD<br>
 Converts Binary to Binary Coded Decimal using double dabble/shift add 3 method. Tested by implementing previous calculator<br>
-<br> Block Diagram<br>
-goes here
+<br>Diagram<br>
+![Lab2 diagram](/Lab2/photos/Conversion_Diagram.png)
 - [Project Folder](/Lab2/project/)
 - [Top Module](/Lab2/sources/TOP.v)
 - [Dependency Modules](/Lab2/sources/dependencies/)
@@ -32,8 +30,6 @@ goes here
 <!-- -->
 Lab 3: Rudimentary 7-Segment Display Driver<br>
 Uses combinational logic to display BCD numbers onto the 7-Segment Displays on the board. Wired to output of simple calculator to display the result of simple calculations<br>
-<br> Block Diagram<br>
-goes here
 - [Project Folder](/Lab3/project/)
 - [Top Module](/Lab3/sources/simple_calc_first_sseg.v)
 - [Dependency Modules](/Lab3/sources/Dependencies/)
@@ -42,7 +38,8 @@ goes here
 Lab 4: Accumulator<br>
 Uses a register file to store the results of a calculator in memory. Which can be addressed and accessed using the load input<br>
 <br> Block Diagram<br>
-goes here
+<br> Block Diagram<br>
+![lab4 bd](/Lab4/photos/Block_Diagram.png)
 - [Project Folder](/Lab4/project/)
 - [Top Module](/Lab4/sources/accumulator.v)
 - [Dependency Modules](Lab4/sources/Dependencies/)
@@ -51,7 +48,7 @@ goes here
 Lab 5: UpDownLoad Counter<br>
 Updated Display Driver uses time multiplexed signals to display multiple numbers at once, implemented as an UDL counter that can increment, decrement, or load a number from the inputs.<br>
 <br> Block Diagram<br>
-goes here
+![Lab5 bd](/Lab5/photos/Block_Diagram_Lab5.png)
 - [Project Folder](/Lab5/project/)
 - [Display Driver Module](/Lab5/sources/sseg_driver_m.v)
 - [UDL Counter Module](/Lab5/sources/counter_application.v)
@@ -60,8 +57,6 @@ goes here
 <!-- -->
 Lab 6: Stopwatch<br>
 Uses up counters and time multiplexed display driver to implement a stopwatch, with set/reset using pushbuttons.<br>
-<br> Block Diagram<br>
-goes here
 - [Project Folder](/Lab6/project/)
 - [Stopwatch Top Module](/Lab6/sources/Stopwatch.v)
 - [Dependency Modules](Lab6/sources/Dependencies/)
@@ -104,6 +99,9 @@ Uses an FSM to take coin inputs(nickel, dime, quarter) until the total adds up t
 Lab 10: Morse Decoder<br>
 Takes a morse code input through a button and converts to binary, 0 for dot, 1 for dash, and a positional counter that helps to differentiate between a 0(no information) and a 0(dot detected).<br>
 <br>FSM State Diagram<br>
+goes here<br>
+<br>Block Diagram<br>
+![lab10 bd](/Lab10/photos/Block_Diagram_Lab10.png)
 - [Project Folder](/Lab10/project/)
 - [Top Module](/Lab10/sources/morse_decoder.v)
 - [Dependency Modules](/Lab10/sources/Dependencies/)
@@ -112,7 +110,7 @@ Takes a morse code input through a button and converts to binary, 0 for dot, 1 f
 Lab 11: Morse to ASCII<br>
 Uses Lab 10 morse decoder along with FIFO module and BRAM to convert the detected morse sequence into a valid ASCII character.<br>
 <br>Block Diagram<br>
-goes here
+![lab11 bd](/Lab11/photos/Block_Diagram_Lab11.png)
 - [Project Folder](/Lab11/project/)
 - [Top Module](/Lab11/sources/morse2ASCII.v)
 - [Dependecy Modules](/Lab11/sources/Dependencies/)
@@ -121,6 +119,7 @@ goes here
 Lab 12: Morse to UART<br>
 Building off of labs 10 and 11, connect the Morse decoder through the USB using UART. Sends ASCII characters to a terminal connected to your USB port.<br>
 <br>Block Diagram<br>
+![lab12 bd](/Lab12/photos/Block_Diagram_Lab12.png)
 - [Project Folder](/Lab12/project/)
 - [Top Module](/Lab12/sources/morse2ASCII.v)
 - [Dependency Modules](/Lab12/sources/Dependencies)
